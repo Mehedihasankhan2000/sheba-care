@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/lib/api.ts","./src/lib/useliverefresh.ts","./src/pages/doctor/practicemanager.tsx","./src/pages/doctor/schedulemanager.tsx","./src/pages/patient/doctordiscovery.tsx","./src/pages/patient/practiceavailability.tsx"],"version":"5.9.3"}
